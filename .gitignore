@@ -1,0 +1,13 @@
+# 默认忽略全部文件与目录（彻底防止 .env、脚本与文稿泄露）
+*
+
+# 仅放行必须的路径层级、feed.xml 与正式 MP3 音频
+!.gitignore
+!feed.xml
+!output/
+!output/*/
+!output/*/audio/
+!output/*/audio/*.mp3
+
+# 明确排除冒烟测试音频
+output/*/audio/_test*.mp3
