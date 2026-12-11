@@ -5,11 +5,29 @@
     <link>https://wuclear.github.io/ec-pod-7k3m9x</link>
     <description>经济学人</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:01:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:03:00 +0800</lastBuildDate>
     <atom:link href="https://wuclear.github.io/ec-pod-7k3m9x/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The Economist (TTS)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[特刊 12_11] 03 你和你的研究_下篇_现场问答</title>
+      <description>你和你的研究_下篇_现场问答</description>
+      <pubDate>Fri, 11 Dec 2026 08:03:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/03_你和你的研究_下篇_现场问答.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/03_%E4%BD%A0%E5%92%8C%E4%BD%A0%E7%9A%84%E7%A0%94%E7%A9%B6_%E4%B8%8B%E7%AF%87_%E7%8E%B0%E5%9C%BA%E9%97%AE%E7%AD%94.mp3" length="21025850" type="audio/mpeg" />
+      <itunes:duration>1314</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[特刊 12_11] 02 你和你的研究_上篇_演讲正文</title>
+      <description>你和你的研究_上篇_演讲正文</description>
+      <pubDate>Fri, 11 Dec 2026 08:02:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/02_你和你的研究_上篇_演讲正文.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/02_%E4%BD%A0%E5%92%8C%E4%BD%A0%E7%9A%84%E7%A0%94%E7%A9%B6_%E4%B8%8A%E7%AF%87_%E6%BC%94%E8%AE%B2%E6%AD%A3%E6%96%87.mp3" length="29379182" type="audio/mpeg" />
+      <itunes:duration>1836</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[特刊 12_11] 01 致富与守富</title>
       <description>致富与守富</description>
