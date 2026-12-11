@@ -5,11 +5,29 @@
     <link>https://wuclear.github.io/ec-pod-7k3m9x</link>
     <description>经济学人</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:03:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:05:00 +0800</lastBuildDate>
     <atom:link href="https://wuclear.github.io/ec-pod-7k3m9x/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The Economist (TTS)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[特刊 12_11] 05 这就是水</title>
+      <description>这就是水</description>
+      <pubDate>Fri, 11 Dec 2026 08:05:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/05_这就是水.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/05_%E8%BF%99%E5%B0%B1%E6%98%AF%E6%B0%B4.mp3" length="23758466" type="audio/mpeg" />
+      <itunes:duration>1485</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[特刊 12_11] 04 我人生中所有走对的事，都遵循同一个设计过程</title>
+      <description>我人生中所有走对的事，都遵循同一个设计过程</description>
+      <pubDate>Fri, 11 Dec 2026 08:04:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/04_我人生中所有走对的事，都遵循同一个设计过程.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/04_%E6%88%91%E4%BA%BA%E7%94%9F%E4%B8%AD%E6%89%80%E6%9C%89%E8%B5%B0%E5%AF%B9%E7%9A%84%E4%BA%8B%EF%BC%8C%E9%83%BD%E9%81%B5%E5%BE%AA%E5%90%8C%E4%B8%80%E4%B8%AA%E8%AE%BE%E8%AE%A1%E8%BF%87%E7%A8%8B.mp3" length="19678768" type="audio/mpeg" />
+      <itunes:duration>1230</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[特刊 12_11] 03 你和你的研究_下篇_现场问答</title>
       <description>你和你的研究_下篇_现场问答</description>
