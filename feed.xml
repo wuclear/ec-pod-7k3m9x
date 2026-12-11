@@ -5,11 +5,29 @@
     <link>https://wuclear.github.io/ec-pod-7k3m9x</link>
     <description>经济学人</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:06:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:08:00 +0800</lastBuildDate>
     <atom:link href="https://wuclear.github.io/ec-pod-7k3m9x/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The Economist (TTS)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[特刊 12_11] 08 论生命之短暂_第二集_第6至10章</title>
+      <description>论生命之短暂_第二集_第6至10章</description>
+      <pubDate>Fri, 11 Dec 2026 08:08:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/08_论生命之短暂_第二集_第6至10章.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/08_%E8%AE%BA%E7%94%9F%E5%91%BD%E4%B9%8B%E7%9F%AD%E6%9A%82_%E7%AC%AC%E4%BA%8C%E9%9B%86_%E7%AC%AC6%E8%87%B310%E7%AB%A0.mp3" length="19246597" type="audio/mpeg" />
+      <itunes:duration>1203</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[特刊 12_11] 07 论生命之短暂_第一集_第1至5章</title>
+      <description>论生命之短暂_第一集_第1至5章</description>
+      <pubDate>Fri, 11 Dec 2026 08:07:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/07_论生命之短暂_第一集_第1至5章.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/07_%E8%AE%BA%E7%94%9F%E5%91%BD%E4%B9%8B%E7%9F%AD%E6%9A%82_%E7%AC%AC%E4%B8%80%E9%9B%86_%E7%AC%AC1%E8%87%B35%E7%AB%A0.mp3" length="15121760" type="audio/mpeg" />
+      <itunes:duration>945</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[特刊 12_11] 06 草包族科学</title>
       <description>草包族科学</description>
