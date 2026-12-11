@@ -5,11 +5,20 @@
     <link>https://wuclear.github.io/ec-pod-7k3m9x</link>
     <description>经济学人</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:02:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:01:00 +0800</lastBuildDate>
     <atom:link href="https://wuclear.github.io/ec-pod-7k3m9x/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The Economist (TTS)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[特刊 12_11] 01 致富与守富</title>
+      <description>致富与守富</description>
+      <pubDate>Fri, 11 Dec 2026 08:01:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_11/audio/01_致富与守富.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_11/audio/01_%E8%87%B4%E5%AF%8C%E4%B8%8E%E5%AE%88%E5%AF%8C.mp3" length="19384523" type="audio/mpeg" />
+      <itunes:duration>1212</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[特刊 12_10] 02 如何掌控金钱这场游戏_下篇_财富日实操手册</title>
       <description>如何掌控金钱这场游戏_下篇_财富日实操手册</description>
