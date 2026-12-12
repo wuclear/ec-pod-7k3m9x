@@ -5,11 +5,29 @@
     <link>https://wuclear.github.io/ec-pod-7k3m9x</link>
     <description>经济学人</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:10:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:02:00 +0800</lastBuildDate>
     <atom:link href="https://wuclear.github.io/ec-pod-7k3m9x/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The Economist (TTS)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[特刊 12_12] 02 长期回报在骗你_下篇_价值因子的平反与启示</title>
+      <description>长期回报在骗你_下篇_价值因子的平反与启示</description>
+      <pubDate>Sat, 12 Dec 2026 08:02:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_12/audio/02_长期回报在骗你_下篇_价值因子的平反与启示.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_12/audio/02_%E9%95%BF%E6%9C%9F%E5%9B%9E%E6%8A%A5%E5%9C%A8%E9%AA%97%E4%BD%A0_%E4%B8%8B%E7%AF%87_%E4%BB%B7%E5%80%BC%E5%9B%A0%E5%AD%90%E7%9A%84%E5%B9%B3%E5%8F%8D%E4%B8%8E%E5%90%AF%E7%A4%BA.mp3" length="26016697" type="audio/mpeg" />
+      <itunes:duration>1626</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[特刊 12_12] 01 长期回报在骗你_上篇_美股美债与海外市场</title>
+      <description>长期回报在骗你_上篇_美股美债与海外市场</description>
+      <pubDate>Sat, 12 Dec 2026 08:01:00 +0800</pubDate>
+      <guid isPermaLink="false">output/special_2026_12_12/audio/01_长期回报在骗你_上篇_美股美债与海外市场.mp3</guid>
+      <enclosure url="https://wuclear.github.io/ec-pod-7k3m9x/output/special_2026_12_12/audio/01_%E9%95%BF%E6%9C%9F%E5%9B%9E%E6%8A%A5%E5%9C%A8%E9%AA%97%E4%BD%A0_%E4%B8%8A%E7%AF%87_%E7%BE%8E%E8%82%A1%E7%BE%8E%E5%80%BA%E4%B8%8E%E6%B5%B7%E5%A4%96%E5%B8%82%E5%9C%BA.mp3" length="27153964" type="audio/mpeg" />
+      <itunes:duration>1697</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[特刊 12_11] 10 论生命之短暂_第四集_第16至20章</title>
       <description>论生命之短暂_第四集_第16至20章</description>
